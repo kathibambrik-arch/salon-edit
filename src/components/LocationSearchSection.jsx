@@ -2,8 +2,8 @@ import React, { useState, useMemo } from 'react';
 import { motion } from 'framer-motion';
 import { findNearestSalon } from '@/lib/nearest-salon';
 
-// Comprehensive list of Australian suburbs and their approximate coordinates
-const australianSuburbs = [
+// Comprehensive list of suburbs and their approximate coordinates
+const suburbs = [
   { name: 'Sydney', state: 'NSW', lat: -33.8688, lon: 151.2093 },
   { name: 'Melbourne', state: 'VIC', lat: -37.8136, lon: 144.9631 },
   { name: 'Brisbane', state: 'QLD', lat: -27.4698, lon: 153.0251 },
@@ -72,7 +72,7 @@ export default function LocationSearchSection() {
   const [searched, setSearched] = useState(false);
 
   const sortedSuburbs = useMemo(
-    () => australianSuburbs.sort((a, b) => a.name.localeCompare(b.name)),
+    () => suburbs.sort((a, b) => a.name.localeCompare(b.name)),
     []
   );
 

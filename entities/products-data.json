@@ -2,7 +2,7 @@
   {
     "id": "p001",
     "name": "Everyday Hydrating Shampoo",
-    "brand": "Aussie Roots",
+    "brand": "Pure Roots",
     "description": "Gentle, sulfate-free shampoo for daily hydration.",
     "price": 14,
     "compare_at_price": 18,
@@ -15,7 +15,7 @@
   {
     "id": "p002",
     "name": "Light Repair Conditioner",
-    "brand": "Koala Care",
+    "brand": "Gentle Care",
     "description": "Lightweight conditioner for soft, manageable hair.",
     "price": 15.5,
     "compare_at_price": 20,
@@ -28,7 +28,7 @@
   {
     "id": "p003",
     "name": "Flexible Hold Styling Cream",
-    "brand": "DownUnder Styling",
+    "brand": "Signature Styling",
     "description": "Adds hold and shine without stiffness.",
     "price": 12,
     "category": "styling",
@@ -40,7 +40,7 @@
   {
     "id": "p004",
     "name": "Nourish Hair Oil",
-    "brand": "Botanique AU",
+    "brand": "Botanique",
     "description": "Lightweight oil to nourish ends and add shine.",
     "price": 18,
     "category": "treatment",
@@ -52,7 +52,7 @@
   {
     "id": "p005",
     "name": "Heat Shield Spray",
-    "brand": "ShieldPro AU",
+    "brand": "ShieldPro",
     "description": "Protects hair from heat styling up to 230°C.",
     "price": 11.5,
     "category": "styling",
@@ -64,7 +64,7 @@
   {
     "id": "p006",
     "name": "Revive Scalp Treatment",
-    "brand": "RootCare AU",
+    "brand": "RootCare",
     "description": "Soothe and rebalance the scalp with natural extracts.",
     "price": 19,
     "category": "treatment",
@@ -76,7 +76,7 @@
   {
     "id": "p007",
     "name": "Volume Boost Mousse",
-    "brand": "LiftLab AU",
+    "brand": "LiftLab",
     "description": "Adds long-lasting root lift and soft body.",
     "price": 10.5,
     "category": "styling",
@@ -88,7 +88,7 @@
   {
     "id": "p039",
     "name": "Lightweight Shine Spray",
-    "brand": "Repairly AU",
+    "brand": "Repairly",
     "description": "Adds instant shine without weight.",
     "price": 12,
     "category": "styling",
@@ -100,7 +100,7 @@
   {
     "id": "p040",
     "name": "Professional Heat Comb",
-    "brand": "ToolsPro AU",
+    "brand": "ToolsPro",
     "description": "Wide-tooth comb for detangling wet hair safely.",
     "price": 9,
     "category": "tools",
@@ -112,7 +112,7 @@
   {
     "id": "p041",
     "name": "Daily Gentle Shampoo",
-    "brand": "Aussie Roots",
+    "brand": "Pure Roots",
     "description": "Balanced formula for daily cleansing.",
     "price": 13,
     "category": "shampoo",
@@ -124,7 +124,7 @@
   {
     "id": "p042",
     "name": "Clarify + Moisture Duo",
-    "brand": "Koala Care",
+    "brand": "Gentle Care",
     "description": "Clarifying shampoo and hydrating conditioner combo.",
     "price": 26,
     "category": "sets",
@@ -148,7 +148,7 @@
   {
     "id": "p044",
     "name": "Smoothing Shampoo",
-    "brand": "Repairly AU",
+    "brand": "Repairly",
     "description": "Sulfate-free smoothing shampoo for frizz control.",
     "price": 14,
     "category": "shampoo",
@@ -160,7 +160,7 @@
   {
     "id": "p045",
     "name": "Salon Clay Paste",
-    "brand": "DownUnder Styling",
+    "brand": "Signature Styling",
     "description": "Matte paste for short textured cuts.",
     "price": 10.5,
     "category": "styling",
@@ -184,7 +184,7 @@
   {
     "id": "p047",
     "name": "Salon Hot Brush",
-    "brand": "ToolsPro AU",
+    "brand": "ToolsPro",
     "description": "Round brush for salon-style blowouts.",
     "price": 14,
     "category": "tools",
@@ -196,7 +196,7 @@
   {
     "id": "p048",
     "name": "Strengthening Conditioner",
-    "brand": "PureForm AU",
+    "brand": "PureForm",
     "description": "Strengthens hair and reduces breakage.",
     "price": 16,
     "category": "conditioner",
@@ -208,7 +208,7 @@
   {
     "id": "p049",
     "name": "Hydrating Leave-in Mist",
-    "brand": "Botanique AU",
+    "brand": "Botanique",
     "description": "Quick hydration boost with light conditioning.",
     "price": 12,
     "category": "styling",
@@ -220,7 +220,7 @@
   {
     "id": "p050",
     "name": "Repair Duo Pack",
-    "brand": "Repairly AU",
+    "brand": "Repairly",
     "description": "Shampoo and mask for damaged hair repair.",
     "price": 32,
     "category": "sets",
@@ -232,7 +232,7 @@
   {
     "id": "p051",
     "name": "Gentle Kids Shampoo",
-    "brand": "Aussie Roots Kids",
+    "brand": "Pure Roots Kids",
     "description": "Tear-free, gentle shampoo for kids.",
     "price": 8.5,
     "category": "shampoo",
@@ -244,7 +244,7 @@
   {
     "id": "p052",
     "name": "Hydrating Scalp Serum",
-    "brand": "RootCare AU",
+    "brand": "RootCare",
     "description": "Targeted serum for dry, itchy scalps.",
     "price": 17,
     "category": "treatment",
@@ -256,7 +256,7 @@
   {
     "id": "p053",
     "name": "Matte Finish Paste",
-    "brand": "DownUnder Styling",
+    "brand": "Signature Styling",
     "description": "Low shine paste for texture and separation.",
     "price": 10,
     "category": "styling",
@@ -268,7 +268,7 @@
   {
     "id": "p054",
     "name": "Colour Protect Duo",
-    "brand": "ColourSafe AU",
+    "brand": "ColourSafe",
     "description": "Shampoo and conditioner to protect colour vibrancy.",
     "price": 28,
     "category": "sets",
@@ -280,7 +280,7 @@
   {
     "id": "p055",
     "name": "Shine & Heat Protect Oil",
-    "brand": "ShieldPro AU",
+    "brand": "ShieldPro",
     "description": "Protects from heat and adds glossy finish.",
     "price": 17.5,
     "category": "treatment",
@@ -292,7 +292,7 @@
   {
     "id": "p056",
     "name": "Texturising Salt Paste",
-    "brand": "Coastal Hair AU",
+    "brand": "Coastal Hair",
     "description": "Gives grit and texture for undone styles.",
     "price": 11,
     "category": "styling",
@@ -304,7 +304,7 @@
   {
     "id": "p057",
     "name": "Hydrating Conditioner 500ml",
-    "brand": "Koala Care",
+    "brand": "Gentle Care",
     "description": "Extra volume bottle for long lasting hydration.",
     "price": 22,
     "category": "conditioner",
@@ -316,7 +316,7 @@
   {
     "id": "p058",
     "name": "Leave-in Repair Cream",
-    "brand": "Repairly AU",
+    "brand": "Repairly",
     "description": "Daily leave-in to repair and protect hair fibers.",
     "price": 16,
     "category": "treatment",
@@ -340,7 +340,7 @@
   {
     "id": "p060",
     "name": "Daily Styling Cream",
-    "brand": "DownUnder Styling",
+    "brand": "Signature Styling",
     "description": "Light control for everyday styles.",
     "price": 9.5,
     "category": "styling",
@@ -352,7 +352,7 @@
   {
     "id": "p061",
     "name": "Sensitive Scalp Shampoo",
-    "brand": "PureForm AU",
+    "brand": "PureForm",
     "description": "Soothing formula for sensitive scalps.",
     "price": 14,
     "category": "shampoo",
@@ -364,7 +364,7 @@
   {
     "id": "p062",
     "name": "Thermal Protect Serum",
-    "brand": "ShieldPro AU",
+    "brand": "ShieldPro",
     "description": "Protects hair from daily heat styling and adds shine.",
     "price": 12.5,
     "category": "treatment",
@@ -376,7 +376,7 @@
   {
     "id": "p063",
     "name": "Beach Wave Mist",
-    "brand": "Coastal Hair AU",
+    "brand": "Coastal Hair",
     "description": "Spray for soft waves and texture.",
     "price": 10,
     "category": "styling",
@@ -388,7 +388,7 @@
   {
     "id": "p064",
     "name": "Hydrating Conditioner 250ml",
-    "brand": "Aussie Roots",
+    "brand": "Pure Roots",
     "description": "Balanced care for normal to dry hair.",
     "price": 12.5,
     "category": "conditioner",
@@ -400,7 +400,7 @@
   {
     "id": "p065",
     "name": "Moisture Boost Capsules",
-    "brand": "Wellness AU",
+    "brand": "Wellness Pro",
     "description": "Nutritional support for soft, healthy hair.",
     "price": 13.5,
     "category": "supplements",
@@ -424,7 +424,7 @@
   {
     "id": "p067",
     "name": "Professional Paddle Brush",
-    "brand": "ToolsPro AU",
+    "brand": "ToolsPro",
     "description": "Detangling brush for smooth finishes.",
     "price": 12,
     "category": "tools",
@@ -436,7 +436,7 @@
   {
     "id": "p068",
     "name": "Light Hydration Shampoo",
-    "brand": "PureForm AU",
+    "brand": "PureForm",
     "description": "Lightweight daily shampoo for all hair types.",
     "price": 13,
     "category": "shampoo",
@@ -448,7 +448,7 @@
   {
     "id": "p069",
     "name": "Natural Volume Spray",
-    "brand": "LiftLab AU",
+    "brand": "LiftLab",
     "description": "Adds body and lift to fine hair.",
     "price": 11,
     "category": "styling",
@@ -460,7 +460,7 @@
   {
     "id": "p070",
     "name": "Hydrating Overnight Oil",
-    "brand": "Botanique AU",
+    "brand": "Botanique",
     "description": "Overnight oil treatment for dry hair.",
     "price": 19.5,
     "category": "treatment",
@@ -472,7 +472,7 @@
   {
     "id": "p071",
     "name": "Daily Conditioning Balm",
-    "brand": "Aussie Roots",
+    "brand": "Pure Roots",
     "description": "Light balm to detangle and nourish daily.",
     "price": 12.5,
     "category": "conditioner",
@@ -484,7 +484,7 @@
   {
     "id": "p072",
     "name": "Salon Texture Spray",
-    "brand": "Coastal Hair AU",
+    "brand": "Coastal Hair",
     "description": "Adds volume and texture for lived-in styles.",
     "price": 11.5,
     "category": "styling",
@@ -508,7 +508,7 @@
   {
     "id": "p074",
     "name": "Heat Defense Milk",
-    "brand": "ShieldPro AU",
+    "brand": "ShieldPro",
     "description": "Light milk to protect from styling heat and humidity.",
     "price": 13,
     "category": "styling",
@@ -520,7 +520,7 @@
   {
     "id": "p075",
     "name": "Repair & Grow Capsules",
-    "brand": "Wellness AU",
+    "brand": "Wellness Pro",
     "description": "Daily supplement to support hair strength and growth.",
     "price": 15.5,
     "category": "supplements",
@@ -532,7 +532,7 @@
   {
     "id": "p076",
     "name": "Moisture Lock Serum",
-    "brand": "Repairly AU",
+    "brand": "Repairly",
     "description": "Seals moisture for smoother ends.",
     "price": 16,
     "category": "treatment",
@@ -544,7 +544,7 @@
   {
     "id": "p077",
     "name": "Salon Styling Comb",
-    "brand": "ToolsPro AU",
+    "brand": "ToolsPro",
     "description": "Fine-tooth comb for precision styling.",
     "price": 8,
     "category": "tools",
@@ -556,7 +556,7 @@
   {
     "id": "p078",
     "name": "Hydrating Shampoo 1L",
-    "brand": "Aussie Roots",
+    "brand": "Pure Roots",
     "description": "Economy-sized hydrating shampoo for families.",
     "price": 28,
     "category": "shampoo",
@@ -568,7 +568,7 @@
   {
     "id": "p079",
     "name": "Protein Repair Conditioner",
-    "brand": "PureForm AU",
+    "brand": "PureForm",
     "description": "Strengthens and repairs weakened hair fibers.",
     "price": 18,
     "category": "conditioner",
@@ -580,7 +580,7 @@
   {
     "id": "p080",
     "name": "Sea Mineral Treatment",
-    "brand": "Coastal Hair AU",
+    "brand": "Coastal Hair",
     "description": "Mineral-rich treatment for body and shine.",
     "price": 18.5,
     "category": "treatment",
@@ -592,7 +592,7 @@
   {
     "id": "p081",
     "name": "Flexible Hold Gel",
-    "brand": "DownUnder Styling",
+    "brand": "Signature Styling",
     "description": "Medium-hold gel with no crunchy finish.",
     "price": 9,
     "category": "styling",
@@ -604,7 +604,7 @@
   {
     "id": "p082",
     "name": "Revive Scalp Scrub",
-    "brand": "RootCare AU",
+    "brand": "RootCare",
     "description": "Exfoliating scrub to remove buildup and refresh the scalp.",
     "price": 16.5,
     "category": "treatment",
@@ -628,7 +628,7 @@
   {
     "id": "p084",
     "name": "Hydrate Daily Conditioner",
-    "brand": "Aussie Roots",
+    "brand": "Pure Roots",
     "description": "Light conditioner for daily moisture balance.",
     "price": 13,
     "category": "conditioner",
@@ -652,7 +652,7 @@
   {
     "id": "p086",
     "name": "Thermal Guard Spray",
-    "brand": "ShieldPro AU",
+    "brand": "ShieldPro",
     "description": "Heat protection for styling tools.",
     "price": 12,
     "category": "styling",
@@ -664,7 +664,7 @@
   {
     "id": "p087",
     "name": "Natural Bounce Mousse",
-    "brand": "LiftLab AU",
+    "brand": "LiftLab",
     "description": "Adds body and spring to curls and waves.",
     "price": 11,
     "category": "styling",
@@ -676,7 +676,7 @@
   {
     "id": "p088",
     "name": "Hydrating Daily Oil",
-    "brand": "Botanique AU",
+    "brand": "Botanique",
     "description": "Daily lightweight oil to nourish and shine.",
     "price": 15,
     "category": "treatment",
@@ -688,7 +688,7 @@
   {
     "id": "p089",
     "name": "Salon Detangling Brush",
-    "brand": "ToolsPro AU",
+    "brand": "ToolsPro",
     "description": "Gentle detangling brush for wet and dry hair.",
     "price": 9.5,
     "category": "tools",
@@ -700,7 +700,7 @@
   {
     "id": "p090",
     "name": "Hydrating Shampoo (Ocean Edition)",
-    "brand": "Aussie Roots",
+    "brand": "Pure Roots",
     "description": "Ocean mineral-infused shampoo for hydration.",
     "price": 15,
     "category": "shampoo",
@@ -712,7 +712,7 @@
   {
     "id": "p091",
     "name": "Repair Conditioner 1L",
-    "brand": "PureForm AU",
+    "brand": "PureForm",
     "description": "Large size repair conditioner for salons and home.",
     "price": 30,
     "category": "conditioner",
@@ -724,7 +724,7 @@
   {
     "id": "p092",
     "name": "Sea Salt Wave Paste",
-    "brand": "Coastal Hair AU",
+    "brand": "Coastal Hair",
     "description": "Matte paste with salt texture for beachy looks.",
     "price": 11.5,
     "category": "styling",
@@ -748,7 +748,7 @@
   {
     "id": "p094",
     "name": "Quick Dry Towel",
-    "brand": "ToolsPro AU",
+    "brand": "ToolsPro",
     "description": "Microfiber towel to reduce drying time and frizz.",
     "price": 9,
     "category": "tools",
@@ -760,7 +760,7 @@
   {
     "id": "p095",
     "name": "Hydrating Scalp Oil",
-    "brand": "RootCare AU",
+    "brand": "RootCare",
     "description": "Targeted nourishing oil to support scalp health.",
     "price": 16.5,
     "category": "treatment",
@@ -772,7 +772,7 @@
   {
     "id": "p096",
     "name": "Everyday Volume Mousse",
-    "brand": "LiftLab AU",
+    "brand": "LiftLab",
     "description": "Adds lasting body and bounce.",
     "price": 10,
     "category": "styling",
@@ -796,7 +796,7 @@
   {
     "id": "p098",
     "name": "Herbal Hair Rinse",
-    "brand": "PureForm AU",
+    "brand": "PureForm",
     "description": "Natural herbal rinse to soothe and condition.",
     "price": 12,
     "category": "treatment",
@@ -820,7 +820,7 @@
   {
     "id": "p100",
     "name": "Hydrating Shampoo + Conditioner Travel Set",
-    "brand": "Aussie Roots",
+    "brand": "Pure Roots",
     "description": "Travel duo for hydration on the go.",
     "price": 13,
     "category": "sets",
@@ -832,7 +832,7 @@
   {
     "id": "p101",
     "name": "Nourish Shampoo (Citrus)",
-    "brand": "Koala Care",
+    "brand": "Gentle Care",
     "description": "Citrus-scented shampoo for refreshed hair.",
     "price": 13.5,
     "category": "shampoo",
@@ -844,7 +844,7 @@
   {
     "id": "p102",
     "name": "Coconut Conditioner",
-    "brand": "Aussie Roots",
+    "brand": "Pure Roots",
     "description": "Coconut-scented conditioner for softness and shine.",
     "price": 14,
     "category": "conditioner",
@@ -856,7 +856,7 @@
   {
     "id": "p103",
     "name": "Argan Repair Oil",
-    "brand": "Botanique AU",
+    "brand": "Botanique",
     "description": "Argan-rich oil for shine and control.",
     "price": 18,
     "category": "treatment",
@@ -868,7 +868,7 @@
   {
     "id": "p104",
     "name": "Styling Foam Light Hold",
-    "brand": "LiftLab AU",
+    "brand": "LiftLab",
     "description": "Adds bounce and light hold for natural movement.",
     "price": 10.5,
     "category": "styling",
@@ -892,7 +892,7 @@
   {
     "id": "p106",
     "name": "Sea Minerals Conditioner",
-    "brand": "Coastal Hair AU",
+    "brand": "Coastal Hair",
     "description": "Mineral-rich conditioner for luminous shine.",
     "price": 16.5,
     "category": "conditioner",
@@ -916,7 +916,7 @@
   {
     "id": "p108",
     "name": "Everyday Mousse",
-    "brand": "LiftLab AU",
+    "brand": "LiftLab",
     "description": "Lightweight foam for daily styling and lift.",
     "price": 10,
     "category": "styling",
@@ -928,7 +928,7 @@
   {
     "id": "p109",
     "name": "Repair Travel Pack",
-    "brand": "Repairly AU",
+    "brand": "Repairly",
     "description": "Travel-sized repair kit for weekend trips.",
     "price": 12,
     "category": "sets",

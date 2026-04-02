@@ -9,6 +9,7 @@ const NAV_LINKS = [
   { label: 'Home', page: 'Home' },
   { label: 'Shop', page: 'Shop' },
   { label: 'Services', page: 'Services' },
+  { label: 'Photography', page: 'Photography' },
   { label: 'The Edit', page: 'TheEdit' },
   { label: 'Bookings', page: 'Bookings' },
   { label: 'Gift Vouchers', page: 'GiftVouchers' },
@@ -22,7 +23,7 @@ export default function Navbar({ currentPageName }) {
       {/* Top banner */}
       <div className="bg-[#1a1a1a] text-white text-center py-2 px-4">
         <p className="text-[11px] tracking-[0.25em] uppercase font-light">
-          $15 Flat Rate Shipping Australia-Wide
+          $15 Flat Rate Shipping Country-Wide
         </p>
       </div>
 

@@ -50,6 +50,7 @@
 import Home from './pages/Home';
 import Shop from './pages/Shop';
 import Services from './pages/Services';
+import Photography from './pages/Photography';
 import Bookings from './pages/Bookings';
 import TheEdit from './pages/TheEdit';
 import GiftVouchers from './pages/GiftVouchers';
@@ -62,6 +63,7 @@ export const PAGES = {
     "Home": Home,
     "Shop": Shop,
     "Services": Services,
+    "Photography": Photography,
     "Bookings": Bookings,
     "TheEdit": TheEdit,
     "GiftVouchers": GiftVouchers,

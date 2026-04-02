@@ -136,7 +136,7 @@ export default function Footer() {
             <div className="border-t border-white/10">
                 <div className="max-w-7xl mx-auto px-6 py-6 flex flex-col md:flex-row justify-between items-center gap-4">
                     <p className="text-neutral-500 text-xs" onDoubleClick={handleDoubleClick}>
-                        © The Salon Edit, 2026
+                        © The Salon Edit, {new Date().getFullYear()}
                     </p>
                     <div className="flex gap-6 text-xs text-neutral-500">
                         <a href="#" className="hover:text-white transition-colors">Privacy & Terms</a>

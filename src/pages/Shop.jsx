@@ -73,7 +73,7 @@ export default function Shop() {
                 </p>
                 <h1 className="font-serif text-4xl md:text-5xl text-neutral-900 mb-4">Shop</h1>
                 <p className="text-neutral-500 max-w-lg mx-auto">
-                    Low-tox, high-performance hair care. $15 flat rate shipping Australia-wide.
+                    Low-tox, high-performance hair care. $15 flat rate shipping country-wide.
                 </p>
             </div>
 
